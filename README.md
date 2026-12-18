@@ -150,6 +150,32 @@ This keeps evaluation understandable and makes it easy to find questions where r
 - Answers depend on the quality of extracted PDF text and the local model.
 - The application is intended for local use and does not yet include authentication or multi-user document isolation.
 
-## Reference boundary
+## My role and engineering contribution
 
-The separate audio-transcript project was used only as a read-only technical reference for document metadata, hybrid retrieval, and RRF-style ranking. No audio-transcription, meeting, Jira, or OpenProject functionality was copied into this application, and the reference project was not modified.
+I designed and developed this project as an end-to-end AI engineering application. My work covered the complete path from PDF upload to grounded answer generation and page-level citations.
+
+### Key challenges
+
+- Extracting useful text from PDFs while preserving the original page numbers.
+- Splitting long documents into meaningful overlapping chunks without losing context.
+- Combining semantic search with exact keyword search for technical terms, model names, and error codes.
+- Reducing irrelevant retrieval results and duplicate context before sending information to the LLM.
+- Preventing unsupported answers and making the assistant clearly identify when the document does not contain enough information.
+- Storing embeddings and document metadata reliably with PostgreSQL and pgvector.
+- Evaluating retrieval quality, citation accuracy, and answer faithfulness with a simple repeatable process.
+
+### What I built and improved
+
+- Built a Streamlit interface for uploading PDFs and asking questions conversationally.
+- Implemented page-aware PDF extraction and overlapping document chunking.
+- Added local Ollama embeddings and LLM-based answer generation.
+- Replaced a local-only vector-store approach with PostgreSQL and pgvector for persistent vector storage.
+- Implemented BM25 keyword retrieval alongside semantic vector search.
+- Added Reciprocal Rank Fusion to combine dense and sparse retrieval results.
+- Added file fingerprinting to avoid reprocessing the same PDF unnecessarily.
+- Added source previews and page citations so users can verify answers against the original document.
+- Added safe handling for invalid, empty, and scanned PDFs without silently returning fabricated answers.
+- Added a lightweight evaluation workflow for correct-page retrieval, citation accuracy, and answer faithfulness.
+- Added Docker Compose support to make the PostgreSQL/pgvector setup easier to run locally.
+
+This project demonstrates my ability to design, build, evaluate, and improve a practical RAG system rather than only calling an LLM API.
