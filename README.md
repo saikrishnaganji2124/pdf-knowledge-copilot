@@ -99,7 +99,7 @@ Copy `.env.example` to `.env` and adjust values when needed:
 |---|---|---|
 | `OLLAMA_BASE_URL` | Ollama server URL | `http://localhost:11434` |
 | `EMBEDDING_MODEL` | Embedding model | `nomic-embed-text` |
-| `CHAT_MODEL` | Chat model | `llama3.2:3b` |
+| `CHAT_MODEL` | Chat model | `mistral-small:latest` |
 | `DATABASE_URL` | PostgreSQL + pgvector connection | `postgresql+psycopg://postgres:postgres@localhost:5432/pdf_rag` |
 | `CHUNK_SIZE` | Chunk character target | `700` |
 | `CHUNK_OVERLAP` | Chunk overlap | `100` |
