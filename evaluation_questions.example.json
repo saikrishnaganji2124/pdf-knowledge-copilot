@@ -1,0 +1,7 @@
+[
+  {
+    "question": "Replace this with a question about your PDF",
+    "expected_pages": [1],
+    "required_facts": ["replace", "with", "facts"]
+  }
+]

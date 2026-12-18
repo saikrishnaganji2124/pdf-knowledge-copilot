@@ -1,0 +1,18 @@
+# Local virtual environment; dependencies should be installed from requirements.txt.
+.venv/
+# Local editor and assistant metadata.
+.agents/
+.claude/
+# Python bytecode and generated caches.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Operating-system metadata.
+.DS_Store
+# Local secrets and Streamlit settings.
+.env
+evaluation_questions.json
+.streamlit/
+# Local runtime files.
+*.db
+*.log

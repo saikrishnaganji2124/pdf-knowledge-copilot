@@ -1,0 +1,17 @@
+services:
+  # Run PostgreSQL with the pgvector extension ready for embeddings.
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: pdf-rag-postgres
+    environment:
+      POSTGRES_DB: pdf_rag
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pdf_rag_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  # Keep the database data when the container is restarted.
+  pdf_rag_postgres_data:

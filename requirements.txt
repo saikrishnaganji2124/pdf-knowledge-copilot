@@ -1,0 +1,18 @@
+# Web interface for uploading PDFs and chatting with them.
+streamlit>=1.40
+# PDF text extraction and page access.
+pypdf>=5.0
+# Loading settings from the local .env file.
+python-dotenv>=1.0
+# Core LangChain document types and interfaces.
+langchain-core>=0.3
+# PostgreSQL and pgvector integration for LangChain.
+langchain-postgres>=0.0.12
+# PostgreSQL driver used by LangChain's PGVector store.
+psycopg[binary]>=3.2
+# Text chunking utilities.
+langchain-text-splitters>=0.3
+# Ollama embeddings and chat model integration.
+langchain-ollama>=0.2
+# Keyword retrieval using BM25.
+rank-bm25>=0.2
